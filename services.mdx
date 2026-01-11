@@ -1,0 +1,185 @@
+---
+title: Our Core Services
+description: Explore the range of web development, design, and mobile application services offered by OKS Technologies for your business needs.
+---
+
+## Overview
+
+OKS Technologies delivers comprehensive web development services tailored to your business. You receive expert solutions in web programming, high-load site development, e-commerce platforms, UI/UX design, and mobile applications. Our team handles everything from initial design to deployment and optimization, ensuring scalable, performant applications.
+
+<Callout kind="info">
+  Partner with OKS Technologies to transform your ideas into robust digital products. Contact us for a free consultation.
+</Callout>
+
+## Key Services
+
+Discover our core offerings through these focused services. Each leverages modern technologies to meet high standards.
+
+<Columns cols={2}>
+  <Card title="Web Programming & High-Load Sites" icon="code" href="#web-programming">
+    Build scalable websites that handle thousands of concurrent users with optimized backend and frontend code.
+  </Card>
+  <Card title="E-commerce Platforms" icon="shopping-cart" href="#ecommerce">
+    Create secure, fast online stores with inventory management, payments, and SEO optimization.
+  </Card>
+  <Card title="UI/UX Design" icon="monitor" href="#uiux">
+    Design intuitive interfaces that boost user engagement and conversion rates.
+  </Card>
+  <Card title="Mobile Apps" icon="smartphone" href="#mobile">
+    Develop cross-platform apps using leading frameworks for iOS and Android.
+  </Card>
+</Columns>
+
+## Web Programming and High-Load Development
+
+You benefit from our expertise in building high-load websites using Node.js, React, and cloud infrastructure. We optimize for performance with caching, load balancing, and database sharding.
+
+<Tabs>
+  <Tab title="Node.js Backend" icon="server">
+    Deploy a scalable API server.
+
+    <CodeGroup tabs="server.js">
+    ````javascript
+    const express = require('express');
+    const app = express();
+    const PORT = process.env.PORT || 3000;
+
+    app.use(express.json());
+
+    app.get('/api/users', async (req, res) => {
+      // Simulate high-load query
+      const users = await fetchUsersFromDB();
+      res.json(users);
+    });
+
+    app.listen(PORT, () => {
+      console.log(`Server running on port ${PORT}`);
+    });
+    ````
+    </CodeGroup>
+  </Tab>
+  <Tab title="React Frontend" icon="react">
+    Create responsive components for heavy traffic.
+
+    ````jsx
+    import React, { useState, useEffect } from 'react';
+
+    function UserDashboard() {
+      const [users, setUsers] = useState([]);
+
+      useEffect(() => {
+        fetch('/api/users')
+          .then(res => res.json())
+          .then(setUsers);
+      }, []);
+
+      return (
+        <div>
+          {users.map(user => (
+            <div key={user.id}>{user.name}</div>
+          ))}
+        </div>
+      );
+    }
+
+    export default UserDashboard;
+    ````
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">
+  For sites expecting `{>10,000}` daily users, we implement Redis caching and CDN distribution from day one.
+</Callout>
+
+## E-commerce Platform Creation
+
+Launch optimized e-commerce sites with WooCommerce, Shopify integrations, or custom solutions. You get features like real-time inventory, secure payments via Stripe, and personalized recommendations.
+
+<Steps>
+  <Step title="Platform Selection" icon="settings">
+    Choose your stack based on scale.
+
+    ````bash
+    # Example: Custom Node.js + MongoDB setup
+    npm init -y
+    npm install express mongoose stripe
+    ````
+  </Step>
+  <Step title="Payment Integration" icon="credit-card">
+    Add secure checkout.
+
+    ````javascript
+    const stripe = require('stripe')('YOUR_STRIPE_SECRET_KEY');
+
+    app.post('/create-checkout-session', async (req, res) => {
+      const session = await stripe.checkout.sessions.create({
+        payment_method_types: ['card'],
+        line_items: [{ price: 'price_id', quantity: 1 }],
+        mode: 'payment',
+        success_url: 'https://your-site.com/success',
+      });
+      res.json({ id: session.id });
+    });
+    ````
+  </Step>
+  <Step title="Optimization & Launch" icon="rocket">
+    SEO tune-up and performance testing.
+  </Step>
+</Steps>
+
+## UI/UX Design Principles
+
+Our designers follow principles like consistency, hierarchy, and accessibility. You collaborate via Figma prototypes to refine user flows.
+
+<Expandable title="Advanced UI/UX Workflow" default-open="false">
+  1. Research user personas.
+  2. Wireframe key screens.
+  3. Prototype interactions.
+  4. User test and iterate.
+
+  | Principle     | Benefit                  |
+  |---------------|--------------------------|
+  | Consistency  | Faster user learning    |
+  | Accessibility| Broader audience reach  |
+  | Responsiveness | Mobile-first experience |
+</Expandable>
+
+## Mobile App Development
+
+Develop native-like apps with React Native or Flutter. Target iOS and Android simultaneously for cost efficiency.
+
+<CodeGroup tabs="React Native,Flutter">
+```javascript
+// React Native: App entry
+import React from 'react';
+import { View, Text } from 'react-native';
+
+const App = () => (
+  <View style={{ flex: 1, justifyContent: 'center', alignItems: 'center' }}>
+    <Text>OKS Mobile App</Text>
+  </View>
+);
+
+export default App;
+```
+
+```dart
+// Flutter: Main app
+import 'package:flutter/material.dart';
+
+void main() => runApp(MyApp());
+
+class MyApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      home: Scaffold(
+        body: Center(child: Text('OKS Mobile App')),
+      ),
+    );
+  }
+}
+```
+</CodeGroup>
+
+Ready to start? Review our [portfolio](/portfolio) or [contact us](/contact) for custom quotes.

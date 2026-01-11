@@ -1,0 +1,116 @@
+---
+title: Changelog
+description: Track the latest updates, service enhancements, and company milestones from OKS Technologies.
+---
+
+## Recent Updates
+
+OKS Technologies continuously evolves its web development services to deliver cutting-edge solutions for high-load websites and e-commerce platforms. Review the latest releases below to see how we've expanded our offerings, adopted new technologies, and achieved client milestones.
+
+<Columns cols={3}>
+  <Card title="Web Development" icon="code" href="/docs/web-development">
+    Full-stack solutions with modern frameworks.
+  </Card>
+  <Card title="E-commerce Platforms" icon="shopping-cart" href="/docs/ecommerce">
+    Scalable online stores for high traffic.
+  </Card>
+  <Card title="Mobile Apps" icon="smartphone" href="/docs/mobile">
+    Cross-platform applications.
+  </Card>
+</Columns>
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Launched advanced e-commerce analytics dashboard integrated with real-time data processing.
+- Added support for progressive web apps (PWAs) in all web development projects.
+
+## Improvements
+
+- Enhanced performance for high-load sites by optimizing database queries with indexed searches.
+- Upgraded to React 18 for better server-side rendering in client projects.
+
+## Client Milestones
+
+- Delivered a custom e-commerce platform for RetailMax, handling `>10,000` concurrent users.
+
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "bugfix"]}>
+
+## New Features
+
+- Introduced mobile app development services using React Native for iOS and Android.
+- Integrated AI-driven design tools for faster prototyping.
+
+## Bug Fixes
+
+- Resolved cross-browser compatibility issues in legacy web services.
+- Fixed webhook delivery delays in custom integrations.
+
+## Technology Adoption
+
+Migrated core services to Next.js 14 for improved SEO and performance.
+
+```javascript
+// Example Next.js app structure for new projects
+import { AppRouter } from 'next/dist/client/components/app-router-client';
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en">
+      <body>{children}</body>
+    </html>
+  );
+}
+```
+
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["feature", "breaking"]}>
+
+## New Features
+
+- Full launch of OKS Technologies platform with web programming and design services.
+- Custom high-load website development toolkit released.
+
+## Breaking Changes
+
+- Updated API endpoints to `https://api.example.com/v1` for better versioning.
+
+## Client Success
+
+- Onboarded first enterprise client, EcommPro, with a complete redesign.
+
+</Update>
+
+## Upcoming Announcements
+
+<Callout kind="info">
+  Watch for v1.3.0 in November, featuring headless CMS integrations and expanded DevOps services. Subscribe to our newsletter for early access.
+</Callout>
+
+## How to Leverage Latest Updates
+
+Follow these steps to integrate new features into your projects:
+
+<Steps>
+  <Step title="Review Changelog" icon="book-open">
+    Check the tags like `feature` and `improvement` above.
+  </Step>
+  <Step title="Update Dependencies" icon="download">
+    
+````bash
+npm update oks-technologies-sdk
+````
+
+  </Step>
+  <Step title="Test Integrations" icon="play-circle">
+    Use our sandbox at `https://api.example.com/sandbox`.
+  </Step>
+</Steps>
+
+<Expandable title="Client Success Stories" default-open="true">
+  Highlight: RetailMax saw a 40% increase in site speed after our v1.2.0 optimizations. Contact us to replicate these results.
+</Expandable>

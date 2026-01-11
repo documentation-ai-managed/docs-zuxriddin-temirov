@@ -1,0 +1,119 @@
+{
+  "name": "Zuxriddin Temirov",
+  "initialRoute": "introduction",
+  "colors": {
+    "light": {
+      "brand": "#07244f"
+    },
+    "dark": {
+      "brand": "#455b7b"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "icon": "book",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "icon": "rocket",
+            "pages": [
+              {
+                "title": "Introduction",
+                "path": "introduction",
+                "icon": "home"
+              },
+              {
+                "title": "Getting Started",
+                "path": "getting-started",
+                "icon": "star"
+              }
+            ]
+          },
+          {
+            "group": "Services",
+            "icon": "package",
+            "pages": [
+              {
+                "title": "Services",
+                "path": "services",
+                "icon": "list"
+              },
+              {
+                "title": "Custom Solutions",
+                "path": "custom-solutions",
+                "icon": "puzzle"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "icon": "code",
+        "groups": [
+          {
+            "group": "Endpoints",
+            "openapi": "openapi.yaml"
+          }
+        ]
+      },
+      {
+        "tab": "Help Center",
+        "icon": "help-circle",
+        "pages": [
+          {
+            "title": "Help Center",
+            "path": "help-center",
+            "icon": "home"
+          },
+          {
+            "group": "FAQs",
+            "icon": "help-circle",
+            "expandable": false,
+            "pages": [
+              {
+                "title": "About Zuxriddin Temirov",
+                "path": "help-center/faq/about-zuxriddin-temirov"
+              }
+            ]
+          },
+          {
+            "group": "Troubleshooting",
+            "icon": "alert-triangle",
+            "expandable": false,
+            "pages": [
+              {
+                "title": "Website Slow Load",
+                "path": "help-center/troubleshooting/website-slow-load"
+              }
+            ]
+          },
+          {
+            "group": "Guides",
+            "icon": "book-open",
+            "expandable": false,
+            "pages": [
+              {
+                "title": "Build a Simple App",
+                "path": "help-center/guides/build-simple-app"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Changelog",
+        "icon": "clock",
+        "pages": [
+          {
+            "title": "Release History",
+            "path": "changelog",
+            "icon": "history"
+          }
+        ]
+      }
+    ]
+  }
+}

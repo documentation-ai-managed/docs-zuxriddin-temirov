@@ -1,0 +1,156 @@
+---
+title: Custom Development Solutions
+description: Understand how OKS Technologies delivers tailored web services, integrations, and bespoke software to address unique client challenges.
+---
+
+## Overview
+
+OKS Technologies crafts custom development solutions that fit your specific needs. You receive scalable web applications, seamless third-party integrations, and high-performance e-commerce platforms. The team handles everything from initial design to deployment, ensuring your project scales under load.
+
+<Callout kind="info">
+OKS Technologies uses modern stacks like React, Node.js, and cloud services to build resilient solutions.
+</Callout>
+
+## Core Services
+
+Explore the main areas where OKS Technologies excels in custom development.
+
+<Columns cols={3}>
+  <Card title="Third-Party Integrations" icon="link" href="#integrations">
+    Connect services like payment gateways and CRMs effortlessly.
+  </Card>
+  <Card title="Scalable Applications" icon="trending-up" href="#scalable-apps">
+    Build apps that handle thousands of users without downtime.
+  </Card>
+  <Card title="Collaborative Process" icon="users" href="#process">
+    Work closely with developers through agile iterations.
+  </Card>
+</Columns>
+
+## Integrating Third-Party Web Services
+
+Integrate external APIs into your application to unlock new capabilities. OKS Technologies supports services like Stripe for payments, Auth0 for authentication, and Salesforce for CRM.
+
+<Tabs>
+  <Tab title="Payment Gateway" icon="credit-card">
+    Add Stripe checkout to your e-commerce site.
+
+    <CodeGroup tabs="Node.js,Python">
+      ```javascript
+      const stripe = require('stripe')('YOUR_STRIPE_SECRET_KEY');
+      
+      const session = await stripe.checkout.sessions.create({
+        payment_method_types: ['card'],
+        line_items: [{
+          price_data: {
+            currency: 'usd',
+            product_data: { name: 'Custom T-Shirt' },
+            unit_amount: 2000,
+          },
+          quantity: 1,
+        }],
+        mode: 'payment',
+        success_url: 'https://your-site.com/success',
+        cancel_url: 'https://your-site.com/cancel',
+      });
+      ```
+      ```python
+      import stripe
+      stripe.api_key = 'YOUR_STRIPE_SECRET_KEY'
+      
+      session = stripe.checkout.Session.create(
+        payment_method_types=['card'],
+        line_items=[{
+          'price_data': {
+            'currency': 'usd',
+            'product_data': {'name': 'Custom T-Shirt'},
+            'unit_amount': 2000,
+          },
+          'quantity': 1,
+        }],
+        mode='payment',
+        success_url='https://your-site.com/success',
+        cancel_url='https://your-site.com/cancel',
+      )
+      ```
+    </CodeGroup>
+  </Tab>
+  <Tab title="Authentication" icon="shield">
+    Secure user logins with Auth0.
+
+    ```javascript
+    const { auth0 } = require('./auth0');
+    
+    app.get('/login', (req, res) => {
+      res.redirect(auth0.client.buildAuthURL(
+        req, req.query, { response_type: 'code' }
+      ));
+    });
+    ```
+  </Tab>
+</Tabs>
+
+## Developing Scalable Custom Applications
+
+Create applications that grow with your business. OKS Technologies employs microservices, containerization with Docker, and orchestration via Kubernetes.
+
+```mermaid
+graph TD
+    A[Client Request] --> B[Load Balancer]
+    B --> C[Microservice 1]
+    B --> D[Microservice 2]
+    C --> E[Database]
+    D --> E
+    E --> C
+    E --> D
+```
+
+<Callout kind="tip">
+Use environment variables like `DATABASE_URL` for configuration: `process.env.DATABASE_URL`.
+</Callout>
+
+## Collaborative Development Process
+
+Follow this structured process to ensure alignment and rapid delivery.
+
+<Steps>
+  <Step title="Discovery" icon="search">
+    Define requirements and create wireframes.
+  </Step>
+  <Step title="Design & Prototype" icon="layout">
+    Build interactive prototypes for feedback.
+  </Step>
+  <Step title="Development" icon="code">
+    Implement features in sprints.
+  </Step>
+  <Step title="Review & Iterate" icon="git-branch">
+    Conduct code reviews and client demos.
+  </Step>
+</Steps>
+
+## Quality Assurance and Deployment
+
+OKS Technologies prioritizes rigorous testing and smooth deployments.
+
+<Expandable title="Advanced QA Pipeline" default-open="false">
+Run automated tests before deployment:
+
+````bash
+npm run test:unit
+npm run test:e2e
+npm run lint
+docker build -t app:latest .
+kubectl apply -f k8s/deployment.yaml
+````
+</Expandable>
+
+Deploy to production with CI/CD pipelines using GitHub Actions or GitLab CI.
+
+<Columns cols={2}>
+  <Card title="Next: Quickstart" icon="rocket" href="/quickstart">
+    Start building today.
+  </Card>
+  <Card title="Authentication Guide" icon="lock" href="/authentication">
+    Secure your app.
+  </Card>
+</Columns>
